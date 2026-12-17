@@ -1,0 +1,6 @@
+{
+  "name": "mi-armario",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" }
+}
